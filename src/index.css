@@ -1,0 +1,32 @@
+:root {
+  --bg: #eef1f6;
+  --card-bg: #ffffff;
+  --header-bg: #2563eb;
+  --bubble-user: #2563eb;
+  --bubble-bot: #f1f3f7;
+  --text: #1f2430;
+  --text-muted: #6b7280;
+  --border: #e3e6ee;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  color-scheme: light;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
